@@ -2,7 +2,8 @@ Hier ist der komplette Code zur Aufgabe 4 vom Übungsblatt 1.
 
 **Klasse Konto:**
 
-`import java.util.ArrayList;
+`
+import java.util.ArrayList;
 
 public class Konto {
 	
@@ -20,6 +21,7 @@ public class Konto {
 	public void einzahlen(GeldBetrag betrag) {	
 	}
 }
+
 `
 
 **Klasse Kunde:**

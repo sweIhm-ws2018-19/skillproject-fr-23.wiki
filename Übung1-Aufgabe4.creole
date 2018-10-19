@@ -2,7 +2,7 @@ Hier ist der komplette Code zur Aufgabe 4 vom Übungsblatt 1.
 
 **Klasse Konto:**
 
-`
+{{{
 import java.util.ArrayList;
 
 public class Konto {
@@ -21,12 +21,12 @@ public class Konto {
 	public void einzahlen(GeldBetrag betrag) {	
 	}
 }
-
-`
+}}}
 
 **Klasse Kunde:**
 
-`import java.util.ArrayList;
+{{{
+import java.util.ArrayList;
 
 public abstract class Kunde {
 	
@@ -38,11 +38,13 @@ public abstract class Kunde {
 		
 	}
 
-}`
+}
+}}}
 
 **Klasse Privatkunde:**
 
-`public class Privatkunde extends Kunde {
+{{{
+public class Privatkunde extends Kunde {
 	private String vorname;
 	private String nachname;
 	private Adresse postAdresse;
@@ -54,11 +56,13 @@ public abstract class Kunde {
 		postAdresse = new Adresse(strasse, hausnummer, plz, ort);
 	}
 
-}`
+}
+}}}
 
 **Klasse Geschaeftskunde:**
 
-`public class Geschaeftskunde extends Kunde {
+{{{
+public class Geschaeftskunde extends Kunde {
 	
 	private String firmenname;
 	private Adresse domizilAdresse;
@@ -69,11 +73,13 @@ public abstract class Kunde {
 		domizilAdresse = new Adresse(strasse, hausnummer, plz, ort);
 	}
 
-}`
+}
+}}}
 
 **Klasse Adresse:**
 
-`public class Adresse {
+{{{
+public class Adresse {
 	
 	private String strasse;
 	private int hausnummer;
@@ -86,4 +92,5 @@ public abstract class Kunde {
 		this.plz = plz;
 		this.ort = ort;
 	}
-}`
+}
+}}}

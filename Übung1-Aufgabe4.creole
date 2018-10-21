@@ -1,5 +1,8 @@
 Hier ist der komplette Code zur Aufgabe 4 vom Übungsblatt 1.
 
+Assignee: Fabian Seidlmeier
+Reviewer: Mirjam Held
+
 **Klasse Konto:**
 
 {{{
@@ -18,7 +21,7 @@ public class Konto {
 	public GeldBetrag saldo() {
 	}
 	
-	public void einzahlen(GeldBetrag betrag) {	
+	public void einzahlen(GeldBetrag eing_betrag) {	
 	}
 }
 }}}

@@ -1,5 +1,7 @@
 ## Aufgabe 1
 
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-23/master/UML/%C3%9Cbungsblatt%202/aufgabe1_bild.png)
+
 ## Aufgabe 2 
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/blob/master/UML/%C3%9Cbungsblatt%202/Blatt2A2.png)

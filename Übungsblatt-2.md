@@ -24,7 +24,9 @@
 [Uebung2_6](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/blob/master/UML/%C3%9Cbungsblatt%202/Uebung2_6.png)
 
 ## Aufgabe 7
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/blob/master/UML/%C3%9Cbungsblatt%202/Uebung2_7.png)
 
+[Uebung2_7](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/blob/master/UML/%C3%9Cbungsblatt%202/Uebung2_7.png)
 
 ## Aufgabe 8 
 

@@ -6,3 +6,4 @@ Der erste Entwurf für das Fachklassenmodell:
 
 Offene Fragen:
 - Wie stelle ich die Verbindungen zu externen Diensten dar? (z.B. Google Maps, Telefon)
+- Müssen die Handler auch dargestellt werden oder reicht das Modell?

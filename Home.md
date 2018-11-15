@@ -9,4 +9,4 @@ Die Idee des Alexa Skills „Ask Grandma – bee safe“ ist es, erste Hilfe bei
 * großer Trend zur Beratung zuhause/online 
 * Entlastung von Notaufnahmen 
 * große Zielgruppe
-* falsche Diagnose (Lösung: Weiterleitung an Arzt) ff
+* falsche Diagnose (Lösung: Weiterleitung an Arzt)

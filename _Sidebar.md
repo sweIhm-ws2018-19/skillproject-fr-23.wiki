@@ -6,3 +6,4 @@
 [5. Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/wiki/Fachklassenmodell)  
 [6. 1. Sprint](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/wiki/1.-Sprint)  
 [7. Sequenzdiagramme zum 1.Sprint](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/wiki/Sequenzdiagramm-vom-1.-Sprint)
+[2. Sprint](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/wiki/2.-Sprint)

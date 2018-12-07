@@ -10,7 +10,7 @@ Hier sind die Sequenzdiagramme der Userstories.
 
 ### Ermittlung des Hausmittels und Anwendung
 
-![](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/blob/sprint1/UML/Sequenzdiagramme/Ermittlung%20des%20Grades%20der%20Verletzung.jpeg)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-23/blob/master/UML/Sequenzdiagramme/Ermittlung%20des%20Hausmittels%20und%20Anwendung.jpeg)
 
 ### Verabschiedung
 
